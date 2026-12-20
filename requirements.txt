@@ -1,0 +1,17 @@
+# Import-derived requirements; not a reproduction-tested lockfile.
+# Choose a CUDA-compatible PyTorch build for the original environment.
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+torch
+SimpleITK
+nibabel
+huggingface-hub
+# Explicit historical pin in G24.3:
+monai==1.5.1
+tqdm
+ipython
+ipykernel
+jupyterlab
