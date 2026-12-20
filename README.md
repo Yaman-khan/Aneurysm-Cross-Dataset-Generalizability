@@ -13,7 +13,17 @@ Research code for an external validation study of a 3D U-Net aneurysm detector u
 - `docs/AUDIT_REPORT.md`: comparison of code, archived results and paper, with reproduction limitations.
 - `docs/SOURCE_AUDIT.tsv`: notebook cell counts and exact locations of privacy edits.
 - `.gitignore`: excludes data, outputs, checkpoints and private configuration by default.
+## Trained Model Checkpoints
 
+The repository includes 23 trained PyTorch model checkpoints:
+
+- 5 Lausanne ensemble models
+- 9 fine-tuned models
+- 9 models trained from scratch
+
+All checkpoints are stored in the `models/` directory.
+The models are intended for research use only.
+No medical images or patient-level records are included.
 ## Research questions and recorded results
 
 | Research question | Scope | Main finding recorded in manuscript and G35 backup |
